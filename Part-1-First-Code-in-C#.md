@@ -5,6 +5,6 @@
 - Identify different C# syntax elements like operators, classes, and methods. 
 
 ## First line of code
-```JSX
+```C#
 Console.WriteLine("Hello world");
 ```
