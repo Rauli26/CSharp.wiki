@@ -21,3 +21,59 @@ Console.WriteLine("Hello world");
  ```
 Console.WriteLine('b');
 ```
+### int literals - 123
+### floating-point literals - C# supports three data types to represent decimal numbers: float, double, and decimal
+Float Type    Precision
+----------------------------
+float         ~6-9 digits
+double        ~15-17 digits
+decimal        28-29 digits
+ literal suffix for a float - F or f
+```
+Console.Write(0.25F);
+```
+- double literal when a decimal number is entered without a literal suffix.
+Console.Write(0.25045);
+- decimal literal - To create a decimal literal, append the letter m or M after the number.
+### Boolean literals 
+- If you wanted to print a value representing either true or false, you could use a bool literal.
+### Recap
+The main takeaway is that there are many data types, but you'll focus on just a few for now:
+
+- string for words, phrases, or any alphanumeric data for presentation, not calculation
+- char for a single alphanumeric character
+- int for a whole number
+- decimal for a number with a fractional component
+- bool for a true/false value
+
+## Declare variables
+- Variables are temporary values you store in the computer's memory.
+- Before you can use a variable, you have to declare it.
+- To declare a variable, you first select a data type for the kind of data you want to store, and then give the variable a name that follows the rules.
+## Exercise - Setting and getting values from variables
+- To avoid the possibility of an unassigned local variable, it is recommended that you set the value as soon as possible after you declare it.
+- You must assign (set) a value to a variable before you can retrieve (get) a value from a variable.
+- You can initialize a variable by assigning a value to the variable at the point of declaration.
+- Assignment happens from right to left.
+- You use a single equals character as the assignment operator.
+- To retrieve the value from the variable, you merely use the variable's name.
+
+## Declare implicitly typed local variables
+
+- An implicitly typed local variable is created by using the var keyword followed by a variable initialization. 
+```JSX
+var firstName = "Rauli";
+```
+- The var keyword tells the C# compiler that the data type is implied by the assigned value.
+- ***Variables using the var keyword must be initialized***
+- The var keyword tells the compiler to infer the data type of the variable based on the value it is initialized to.
+- You'll likely see the var keyword as you read other people's code; however, you should use the data type when possible.
+
+
+
+
+
+
+
+
+
