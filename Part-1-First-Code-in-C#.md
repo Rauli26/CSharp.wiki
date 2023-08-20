@@ -69,7 +69,7 @@ var firstName = "Rauli";
 - The var keyword tells the compiler to infer the data type of the variable based on the value it is initialized to.
 - You'll likely see the var keyword as you read other people's code; however, you should use the data type when possible.
 
-## 3. Perform basic string formatting in C#
+# 3. Perform basic string formatting in C#
 
 ### Learning objectives
 After you complete this module, you'll be able to:
@@ -164,3 +164,116 @@ string projectName = ".NET";
 Console.WriteLine($@"c:/{projectName}/Data");
 ```
 
+## Recap
+Recap
+Here's what you've learned about string interpolation so far:
+
+- String interpolation provides an improvement over string concatenation by reducing the number of characters required in some situations.
+- You can combine string interpolation and verbatim literals by combining the symbols for each and using that as a prefix for the string template.
+
+## Challenge: Format and display instructions
+```JSX
+string projectName = "ACME";
+string russianMessage = "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0432\u044b\u0432\u043e\u0434";
+string englishLocation = $@"c:\Excercise\{projectName}\data.tsx";
+string russianLocation = $@"c:\Exercise\{projectName}\ru-RU\data.txt";
+Console.WriteLine($"View English output:\n\t\t{englishLocation}\n");
+Console.WriteLine($"{russianMessage}:\n\t\t{russianLocation}");
+```
+
+# 4. Perform basic operations on numbers in C#
+
+## Learning objectives
+
+After you complete this module, you'll be able to:
+
+- Perform mathematical operations on numeric values
+- Observe implicit type conversion between strings and numeric values
+- Temporarily convert one data type into another
+
+## Exercise - Perform addition with implicit data conversion
+
+```JSX
+// In this example C# compiler implicitly convert the int variable widgetsSold into a string temporarily 
+// so it can concatenate it to the rest of the string. 
+string firstName = "Bob";
+int widgetsSold = 7;
+Console.WriteLine(firstName + " sold " + widgetsSold + " widgets.");
+```
+- The C# compiler tries to help you when it can, but ideally, you would be explicit about your intentions.
+```JSX
+string fName = "Rauli";
+int widgetSold = 7;
+Console.WriteLine(fName + " sold " + widgetSold + 7 + " widgets.");
+\\ Output: Rauli sold 77 widgets. Its concatenating  
+```
+- Add parentheses to clarify your intention to the compiler.
+```JSX
+string fName = "Rauli";
+int widgetSold = 7;
+Console.WriteLine(fName + " sold " + (widgetSold + 7) + " widgets.");
+\\ Output: Rauli sold 14 widgets. Its adding 
+```
+## Recap
+
+Here's what you've learned so far about mathematical operations in C#:
+
+- You can perform mathematical-like addition operations on numbers.
+- Both string concatenation and addition use the plus + symbol. This is called overloading an operator, and the compiler infers the proper use - based on the data types it's operating on.
+When it can, the C# compiler will implicitly convert an int into a string if it's obvious that the developer is trying to concatenate the string representation of a number for presentation purposes.
+- Use parentheses to define an order of operations to explicitly tell the compiler that you want to perform certain operations before other operations.
+
+## Exercise - Perform math operations
+
++ is the addition operator
+- is the subtraction operator
+* is the multiplication operator
+/ is the division operator
+
+## data type cast
+To cast int to decimal, you add the cast operator before the value.
+you would add (decimal) before the variables first and second.
+
+```JSX
+int first = 7;
+int second = 5;
+decimal quotient = (decimal)first / (decimal)second;
+Console.WriteLine(quotient);
+\\Output : 1.4
+```
+## determine the remainder after integer division
+- The modulus operator % tells you the remainder of int division. 
+```JSX
+Console.WriteLine($"Modulus of 200 / 5 : {200 % 5}");
+Console.WriteLine($"Modulus of 7 / 5 : {7 % 5}");
+\\ output : 
+\\ Modulus of 200 / 5 : 0
+\\ Modulus of 7 / 5 : 2
+```
+## Order of operations
+- In math, PEMDAS is an acronym that helps students remember the order of operations. The order is:
+- Parentheses (whatever is inside the parenthesis is performed first)
+- Exponents
+- Multiplication and Division (from left to right)
+- Addition and Subtraction (from left to right)
+- While there's no exponent operator in C#, you can use the System.Math.Pow method.
+
+## Exercise - Increment and decrement values
+```JSX
+int value = 0;     // value is now 0.
+value = value + 5; // value is now 5.
+value += 5;        // value is now 10.
+int value = 0;     // value is now 0.
+value = value + 1; // value is now 1.
+value++;           // value is now 2.
+```
+### Note
+- Operators like +=, -=, *=, ++, and -- are known as compound assignment operators because they compound some operation in addition to assigning the result to the variable. The += operator is specifically termed the addition assignment operator.
+
+## Position the increment and decrement operators
+if you use the operator before the value as in ++value, then the increment will happen before the value is retrieved. Likewise, value++ will increment the value after the value has been retrieved.
+### Recap
+Here's what you've learned so far about mathematical operations in C#:
+
+- Use compound assignment operators like +=, -=, *=, ++, and -- to perform a mathematical operation like increment or decrement, then assign the result into the original variable.
+- Increment and decrement operators perform differently depending on whether the operator is before or after the operand.
