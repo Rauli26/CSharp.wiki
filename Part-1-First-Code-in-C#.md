@@ -113,5 +113,54 @@ c:\source\repos
         (this is where your code goes)
 ```
 
+## Unicode escape characters
+- You can also add encoded characters in literal strings using the \u escape sequence, then a four-character code representing some character in Unicode (UTF-16).
 
+```JSx
+Console.WriteLine("\u3053\u3093\u306B\u3061\u306F World!");
+```
+## Recap
+Here's what you've learned about formatting literal strings so far:
+
+- Use character escape sequences when you need to insert a special character into a literal string, like a tab \t, new line \n, or a double quotation mark \".
+- Use an escape character for the backslash \\ when you need to use a backslash in all other scenarios.
+- Use the @ directive to create a verbatim string literal that keeps all whitespace formatting and backslash characters in a string.
+- Use the \u plus a four-character code to represent Unicode characters (UTF-16) in a string.
+- Unicode characters may not print correctly depending on the application.
+
+## string concatenation
+- simply combining two or more string values into a new string
+
+### 6 methods for string concatenation 
+- using + operator, 
+- using interpolation, 
+- using format(), 
+- join(), 
+- concatenate() methods, and 
+- using StringBuilder. Append() method.
+
+ a) using + operator
+
+```JSX
+string firstName = "Rauli";
+string message = "Hello " + firstName;
+Console.WriteLine(message);
+```
+b) using interpolation
+String interpolation combines multiple values into a single literal string by using a "template" and one or more interpolation expressions. 
+- An interpolation expression is a variable surrounded by an opening and closing curly brace symbol { }. 
+- The literal string becomes a template when it's prefixed by the $ character.
+
+```JSX
+string firstName = "Rauli";
+string lastName = "Kumari";
+Console.WriteLine($"Hello {firstName} {lastName}");
+```
+## Combine verbatim literals and string interpolation
+```JSX
+//In this example, the $ symbol allows you to reference the projectName variable inside the brackets, 
+//while the @ symbol allows you to use the unescaped \ character.
+string projectName = ".NET";
+Console.WriteLine($@"c:/{projectName}/Data");
+```
 
