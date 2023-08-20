@@ -69,11 +69,50 @@ var firstName = "Rauli";
 - The var keyword tells the compiler to infer the data type of the variable based on the value it is initialized to.
 - You'll likely see the var keyword as you read other people's code; however, you should use the data type when possible.
 
+## 3. Perform basic string formatting in C#
 
+### Learning objectives
+After you complete this module, you'll be able to:
 
+Create string data containing tabs, new lines, and other special characters
+Create string data containing Unicode characters
+Combine string data into a new string value via concatenation
+Combine string data into a new string value via interpolation
 
+### Character escape sequences
+- An escape character sequence is an instruction to the runtime to insert a special character that will affect the output of your string.
+- escape character sequence begins with a backslash \ followed by the character you're escaping. 
+- For example, the \n sequence will add a new line, and a \t sequence will add a tab.
 
+```JSX
+Console.WriteLine("Hello\nWorld!");
+Console.WriteLine("Hello\tWorld!");
+```
 
+## Escape sequences scenarios
+
+- What if you need to insert a double-quotation mark in a literal string?
+- Ans -> To handle that situation, use the \" escape sequence:
+```JSX
+Console.Write("Hello \"World\"!")
+```
+- What if you need to use the backslash For eg to display a file path?
+Console.WriteLine("c:\source\repos");  // Error Unrecognized escape sequence
+C# reserves the backslash for escape sequences,
+- Ans -> use the \\ to display a single backslash.
+
+## Verbatim string literal -> @
+- A verbatim string literal will keep all whitespace and characters without the need to escape the backslash. 
+- To create a verbatim string, use the @ directive before the literal string.
+
+```JSX
+Console.WriteLine(@" c:\source\repos
+        (this is where your code goes)");
+//Output
+
+c:\source\repos    
+        (this is where your code goes)
+```
 
 
 
