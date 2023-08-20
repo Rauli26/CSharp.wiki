@@ -277,3 +277,11 @@ Here's what you've learned so far about mathematical operations in C#:
 
 - Use compound assignment operators like +=, -=, *=, ++, and -- to perform a mathematical operation like increment or decrement, then assign the result into the original variable.
 - Increment and decrement operators perform differently depending on whether the operator is before or after the operand.
+
+# 5. Guided project - Calculate and print student grades
+
+Check [here](https://learn.microsoft.com/en-us/training/modules/guided-project-calculate-print-student-grades/)
+
+# 6. Guided project - Calculate final GPA
+
+Check [here](https://learn.microsoft.com/en-us/training/modules/guided-project-calculate-final-gpa/)
