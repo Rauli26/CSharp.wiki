@@ -20,6 +20,48 @@ For example Console.WriteLine();
 
 ## Creating an instance of a class
 - An instance of a class is called an object.
+- Q -> How can you determine whether you need to create an instance of a class before calling its methods?
+- A -> you can attempt to access the method directly from the class itself. If it works, you know that it's a stateless method. 
+
+## Recap
+To call methods of a class in the .NET Class Library, you use the format ClassName.MethodName(), where the . symbol is the member access operator to access a method defined on the class, and the () symbols are the method invocation operators.
+When calling a stateless method, you don't need to create a new instance of its class first.
+When calling a stateful method, you need to create an instance of the class, and access the method on the object.
+Use the new operator to create a new instance of a class.
+An instance of a class is called an object.
+
+## Return values and input parameters of methods
+### void methods -> Don't return a value
+
+### Input parameters
+- Value types (or variables) inside a method.
+- method signature -> Methods use a method signature to define the number of input parameters required and the data type of each parameter.
+
+### Overloaded methods
+- overloaded method signatures -> enables you to call the method with or without parameters.
+- An overloaded method is defined with multiple method signatures. Overloaded methods provide different ways to call the method or provide different types of data.
+Ex - Console.WriteLine(); has 19 overloaded version
+- accept a different number of input parameters.
+
+## Recap
+Methods may accept no parameters or multiple parameters, depending on how they were designed and implemented. When passing in multiple input parameters, separate them with a , symbol.
+Methods may return a value when they complete their task, or they may return nothing (void).
+Overloaded methods support several implementations of the method, each with a unique method signature (the number of input parameters and the data type of each input parameter).
+IntelliSense can help write code more quickly. It provides a quick reference to methods, their return values, their overloaded versions, and the types of their input parameters.
+docs.microsoft.com is the "source of truth" when you want to learn how methods in the .NET Class Library work.
+
+## Complete a challenge activity to discover and implement a method call
+- larger of two number -> System.Math.Max();
+
+
+
+
+
+
+
+
+
+
 
 
 
