@@ -21,3 +21,5 @@ Operator overloading is basically the mechanism of providing a special meaning t
 Inheritance allows a new class (subclass or derived class) to inherit attributes and behaviors (properties and methods) from an existing class (superclass or base class), promoting code reuse and hierarchy.
 ### using keyword
 -"using" keyword is used to import namespaces or manage resources, ensuring proper disposal or release when done.
+### SOAP (Simple Object Access Protocol)
+SOAP is an XML-based messaging protocol for exchanging structured data in a platform-independent and language-neutral manner, often used for web services communication.
