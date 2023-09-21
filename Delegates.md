@@ -59,5 +59,24 @@ HelloFunctionDelegate del = new HelloFunctionDelegate(Hello);
 
 ## Delegate Usage
 - If you want to pass method as an parameter to another method. use delegate.
+- Delegates are extensively used by framework developers.
 - For ex if you have a Employee class with PromoteEmployee method -> method is implemented on basis of experience, and tomorrow someone want to implement that on the basis of salary, they will have to modify the class which we don't want so in this case using delegate will be useful. 
+- If you want to pass function as a parameter think of delegate.
+
+## Lambda expression is based on delegate
+- So in place of doing all the things in your main method for delegate replace that with Lambda expression
+- You can use inline lambda expression instead of creating a delegate, a function and then make a delegate point to a function.
+
+## Multicast in delegates
+- A multicast delegate is a delegate that has reference to more than one function. When you invoke a multicast delegate, all the function that delegate pointing to get invoked.
+- a delegate pointing to more than one function is called multicast delegate
+```
+public delegate void SampleDelegate();
+SampleDelegate sd = del1, del2, del3, del4;
+del1 = new SampleDelegate(Method1);
+del2 = new SampleDelegate(Method2);
+del3 = new SampleDelegate(Method3);
+del4 = del1 + del2 + del3;
+del4();
+``` 
 
