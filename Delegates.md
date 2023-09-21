@@ -57,3 +57,7 @@ HelloFunctionDelegate del = new HelloFunctionDelegate(Hello);
 ### Type safe delegate means
 - signature of the delegate should match signature of the function to which is point to. If signature of the method doesn't match then will get compiler error.
 
+## Delegate Usage
+- If you want to pass method as an parameter to another method. use delegate.
+- For ex if you have a Employee class with PromoteEmployee method -> method is implemented on basis of experience, and tomorrow someone want to implement that on the basis of salary, they will have to modify the class which we don't want so in this case using delegate will be useful. 
+
