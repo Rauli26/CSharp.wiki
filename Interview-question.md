@@ -26,3 +26,11 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 ### Middleware
 - piece of software that can handle a http request or response.
 - A given middleware component has a very specific purpose for eg a middleware component to authenticate user, another middleware for error handling, other for serving static files.  
+### short-circuiting or terminate the request pipeline
+- Generally, each middleware may handle the incoming requests and passes execution to the next middleware for further processing. But a middleware component can decide not to call the next piece of middleware in the pipeline. This is called short-circuiting or terminate the request pipeline.
+### SOLID Principle
+### Design Pattern
+### Can web API have method overloading 
+- Web APIs, like those built with RESTful principles, do not support method overloading in the same way that programming languages do. In traditional programming languages, method overloading allows you to define multiple methods in a class with the same name but different parameter lists, and the appropriate method is called based on the number or types of arguments passed.
+
+- In the context of HTTP-based Web APIs, however, endpoints are typically identified by their HTTP method (e.g., GET, POST, PUT, DELETE) and the URL. The HTTP method and the URL uniquely identify a resource and its associated action. Therefore, you don't have the same method overloading capability as in programming languages.
