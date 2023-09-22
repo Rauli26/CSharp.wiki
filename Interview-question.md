@@ -23,3 +23,6 @@ Inheritance allows a new class (subclass or derived class) to inherit attributes
 -"using" keyword is used to import namespaces or manage resources, ensuring proper disposal or release when done.
 ### SOAP (Simple Object Access Protocol)
 SOAP is an XML-based messaging protocol for exchanging structured data in a platform-independent and language-neutral manner, often used for web services communication.
+### Middleware
+- piece of software that can handle a http request or response.
+- A given middleware component has a very specific purpose for eg a middleware component to authenticate user, another middleware for error handling, other for serving static files.  
