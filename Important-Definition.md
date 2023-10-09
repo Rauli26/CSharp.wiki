@@ -1,0 +1,4 @@
+### Dependency Inject(DI)
+- Dependency Injection (DI) is a design pattern and a technique used in software development to achieve Inversion of Control (IoC) by decoupling the dependent components in a system. 
+- In simple terms, Dependency Injection allows you to remove the hard-coded dependencies between classes and instead provide those dependencies from external sources. This makes your code more modular, testable, and maintainable.
+- Common Dependency Injection frameworks or containers in the C# ecosystem include Microsoft's Dependency Injection Container, Autofac, Ninject, and Castle Windsor.
