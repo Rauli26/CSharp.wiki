@@ -1,0 +1,35 @@
+### OOPS
+- Object-Oriented Programming (OOP) is a programming paradigm that uses objects, classes, and the relationships between them to design and structure software.
+
+### Classes
+- A class is blueprint or template for creating objects. 
+- It defines the structure and behavior that objects of the class will have. 
+### Object 
+- Instance of a class.
+- It represent a specific entity with attribute(data) and method(function) that can operate on data.
+### Encapsulation 
+- Encapsulation is the concept of bundling data (attributes or properties) and the methods (functions) that operate on that data into a single unit called a class.
+- It also involves controlling access to the data by using access modifiers (e.g., public, private, protected) to restrict direct access to internal data.
+### Inheritance
+- Inheritance is the mechanism that allows class(called subclass or derived class) to inherit properties and behavior from another class (called superclass or base class).
+- It promotes code reuse and creation of a hierarchy of classes.
+### Polymorphism 
+- Polymorphism means "many forms." It allows objects of different classes to be treated as objects of a common base class.
+- Polymorphism enables method overriding, where a subclass can provide a specific implementation of a method defined in its superclass.
+### Abstraction
+- Abstraction is the process of simplifying complex reality by modeling the classes based on essential properties and behavior relevant to the problem while ignoring irrelevant details. 
+- It involves defining interfaces or abstract classes that specify a contract without providing a complete implementation.
+### Association 
+- Association represent relationship between two or more classes.
+- It indicate object of one class is connected or associated with object of another class.
+- Association can be one to one, one to many, many to many.
+### Composition
+- Composition is stronger form of association where one class is composed of one or more object of another class.
+- It implies whole part relationship
+- For example a Car class will be composed of Engine, wheel and transmission.
+### Aggregation
+- Aggregation is type of relationship where one class is composed of one or more object of class, but the object can exist independently.
+- It implies has a relationship rather than a "part-of relationship"      
+
+
+ 
