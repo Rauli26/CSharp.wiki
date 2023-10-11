@@ -34,3 +34,14 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 - Web APIs, like those built with RESTful principles, do not support method overloading in the same way that programming languages do. In traditional programming languages, method overloading allows you to define multiple methods in a class with the same name but different parameter lists, and the appropriate method is called based on the number or types of arguments passed.
 
 - In the context of HTTP-based Web APIs, however, endpoints are typically identified by their HTTP method (e.g., GET, POST, PUT, DELETE) and the URL. The HTTP method and the URL uniquely identify a resource and its associated action. Therefore, you don't have the same method overloading capability as in programming languages.
+
+### Code review
+Follow a Checklist:
+Create a checklist of items to review. This can include style guidelines, best practices, and project-specific rules. Common checklist items include:
+Code formatting
+Variable and function naming
+Comments and documentation
+Code structure and organization
+Error handling and edge cases
+Code efficiency and performance
+Security considerations
