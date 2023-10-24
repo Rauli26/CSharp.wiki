@@ -82,7 +82,7 @@ You can nest if statements to narrow down a possible condition. However, you sho
 Use else if statements to create multiple exclusive conditions.
 An else is optional, but it must always come last when included.
 
-# 3 Arrays and the foreach
+# 4 Store and Iterate Through Sequences of Data Using Arrays and the foreach Statement in C#
 
 ## Learning objectives
 In this module you will:
@@ -109,6 +109,62 @@ Use the foreach statement to iterate through each element in an array, executing
 The foreach statement sets the value of the current element in the array to a temporary variable, which you can use in the body of the code block.
 Use the ++ increment operator to add 1 to the current value of a variable.
 
+# 4. Create readable code with conventions, whitespace, and comments in C#
+
+##Learning objectives
+In this module, you will:
+
+Choose descriptive names for variables that describe their purpose and intent.
+Use code comments to temporarily instruct the compiler to ignore lines of code.
+Use code comments to describe higher-level requirements or purpose for a passage of code.
+Write code that effectively uses whitespace to convey the relationship of lines of code.
+
+### Variable name rules
+
+Variable names can contain alphanumeric characters and the underscore character. Special characters like the pound #, the dash -, and the dollar sign $ are not allowed.
+Variable names must begin with an alphabetical letter or an underscore, not a number. Developers use the underscore for a special purpose, so try to not use that for now.
+Variable names must NOT be a C# keyword. For example, these variable name declarations won't be allowed: float float; or string string;.
+Variable names are case-sensitive, meaning that string MyValue; and string myValue; are two different variables.
+
+### Variable name conventions
+- camel case
+- You should choose a name for your variable that represents the kind of data it will hold (not the data type). >For example: bool orderComplete;, NOT bool isComplete;.
+- Variable names should be one or more entire words appended together. Don't use contractions because the name of the variable may be unclear to others who are reading your code. >For example: decimal orderAmount;, NOT decimal odrAmt;.
+- Variable names shouldn't include the data type of the variable.
+### Exercise - Create effective code comments
+-  to leave a note about the intent of a passage of code. 
+- When you want to temporarily remove code from your application to try a different approach,
+- Adding a message like TODO to remind you to look at a given passage of code later. 
+- It's best to use comments for higher-level ideas and not to add comments about how an individual line of code works.
+### Recap
+The main takeaways from this exercise:
+
+Use code comments to leave meaningful notes to yourself about the problem your code solves.
+Don't use code comments that explain how C# or the .NET Class Library works.
+Use code comments when temporarily trying alternative solutions until you're ready to commit to the new code solution, at which point you can delete the old code.
+Never trust comments. They may not reflect the current state of the code after many changes and updates.
+
+### Exercise - Use whitespace to make your code easier to read
+- Whitespace doesn't matter to the compiler. However ...
+- Whitespace, when used properly, can increase your ability to read and comprehend the code.
+- The { and } symbols create code blocks. Many C# constructs require code blocks. These symbols should be placed on a separate line so that their boundaries are clearly visible and readable.
+
+### Recap
+The main takeaways from this exercise:
+
+Use whitespace judiciously to improve the readability of your code.
+Use line feeds to create empty lines to separate phrases of code. A phrase includes lines of code that are similar, or work together.
+Use line feeds to separate code block symbols so that they are on their own line of code.
+Use the tab key to line up a code block with the keyword they're associated with.
+Indent code inside of a code block to show ownership.
+
+### Summary
+
+Your goal was to write code that's easy to read and understand.
+
+You used variable naming conventions to improve the readability of your code. Camel case helps you identify a local variable as opposed to other identifiers in your code. It also gives you a way to use multiple words that describe the purpose of a given variable to the reader. You used code comments to temporarily remove code that you wanted to rewrite before deleting. You also used code comments to add more meaningful explanations of the code's higher-level purpose in the system. Finally, you saw how the compiler doesn't care about whitespace in the code, so you used whitespace judiciously to help improve the readability of your code.
+
+You learned that you write the code once, but read the code many times. Improving readability helps you and other developers maintain and support your code long term.
 
 
 
