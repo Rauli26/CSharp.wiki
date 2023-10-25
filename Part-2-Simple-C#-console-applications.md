@@ -166,6 +166,22 @@ You used variable naming conventions to improve the readability of your code. Ca
 
 You learned that you write the code once, but read the code many times. Improving readability helps you and other developers maintain and support your code long term.
 
+# 5. Guided project - Develop foreach and if-elseif-else structures to process array data in C#
+
+### Learning objectives
+In this module, you'll practice how to:
+
+Use Visual Studio Code to develop a C# console application that uses foreach loops to access array data.
+Use if statements to evaluate expressions and create code branches.
+
+```
+// To create new Console application
+dotnet new console -o ./CsharpProjects/TestProject
+// To build
+dotnet build
+// To run application
+dotnet run
+```
 
 
 
