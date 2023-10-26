@@ -104,3 +104,48 @@ Here's the main takeaways you learned about the switch statement:
 - Use the switch statement when you have one value with many possible matches, each match requiring a branch in your code logic.
 - A single switch section containing code logic can be matched using one or more labels defined by the case keyword.
 - Use the optional default keyword to create a label and a switch section that will be used when no other case labels match.
+
+### 4. Iterate through a code block using for statement in C#
+#### Learning objectives
+After you complete this module, you'll be able to:
+
+Use the for statement to loop through a block of code
+Modify how the .NET Runtime executes the looping logic, changing the value of the iterator, the condition and the pattern
+
+- Use the break keyword to break the iteration statement
+```
+for (int i = 0; i < 10; i++)
+{
+    Console.WriteLine(i);
+    if (i == 7) break;
+}
+```
+- We first saw the break keyword in the module "Branch the flow of code using the switch-case construct in C#". As it turns out, we can use the break keyword to exit out of iteration statements as well.
+
+#### limitation of the foreach statement
+```
+string[] names = { "Alex", "Eddie", "David", "Michael" };
+foreach (var name in names)
+{
+    // Can't do this:
+    if (name == "David") name = "Sammy";
+}
+```
+- you can't reassign the value of name because it is part of the foreach iteration's inner implementation.
+#### Overcoming the limitation of the foreach statement using the for statement
+```
+string[] names = { "Alex", "Eddie", "David", "Michael" };
+for (int i = 0; i < names.Length; i++)
+    if (names[i] == "David") names[i] = "Sammy";
+
+foreach (var name in names) Console.WriteLine(name);
+```
+#### Recap
+Here are a few of the takeaways from this unit:
+
+- The for iteration statement allows you to iterate through a block of code a specific number of times.
+- The for iteration statement allows you to control every aspect of the iteration's mechanics by altering the three conditions inside the parenthesis: the initializer, condition, and iterator.
+- It's common to use the for statement when you need to control how you want to iterate through each item in an array.
+- If your code block has only one line of code, you can eliminate the curly braces and white space if you wish.
+
+### 5. Add looping logic to your code using the do-while and while statements in C#
