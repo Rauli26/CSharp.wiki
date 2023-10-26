@@ -34,3 +34,73 @@ Evaluate inequality using the != operator.
 Evaluate greater than, less than and similar operations using comparison operators like >, <, >=, and <=.
 If a method returns a bool, it can be used as a Boolean expression.
 Use the logical negation operator ! to evaluate the opposite of a given expression.
+
+## 2. Exercise - Implement the conditional operator
+```
+<evaluate this condition> ? <if condition is true, return this value> : <if condition is false, return this value>
+
+//Example
+int saleAmount = 1001;
+int discount = saleAmount > 1000 ? 100 : 50;
+Console.WriteLine(discount);
+```
+### Use the conditional operator inline
+```
+Console.WriteLine($"{(saleAmount > 1000 ? 100 : 50)}");
+```
+
+### Recap
+You should remember the following facts about the conditional operator:
+
+You can use the conditional operator to reduce the size of your code, but you should ensure that the resulting code is easily readable.
+You can use the conditional operator when you need to return a value that's based on a binary condition. Your code will return the first option when the condition evaluates to true, and it will return the second option when the condition evaluates to false.
+
+### Control variable scope and logic using code blocks in C#
+
+#### Learning objectives
+After you complete this module, you'll be able to:
+
+Understand the impact of declaring and initializing variables inside and outside of code blocks
+Remove code blocks in if statements to improve readability when there's only one line of code in the body of the code block
+Describe the purpose and scoping hierarchy for namespaces, classes, and methods
+
+#### Recap
+Here are a few important things to remember about code blocks:
+
+When you define a variable inside of a code block, its visibility is local to that code block and inaccessible outside of that code block.
+To make a variable visible inside and outside of a code block, you must define the variable outside of the code block.
+Don't forget to initialize any variables whose value is set in a code block, such as an if statement.
+
+### Exercise - Remove code blocks from if statements
+When implementing an if statement that includes a single-statement code block, Microsoft recommends that you consider these conventions:
+
+- Never use single-line form (for example: if (flag) Console.WriteLine(flag);
+- Using braces is always accepted, and required if any block of an if/else if/.../else compound statement uses braces or if a single statement body spans multiple lines.
+- Braces may be omitted only if the body of every block associated with an if/else if/.../else compound statement is placed on a single line.
+
+#### Recap
+Here are a few important things to remember about if statement code blocks and readability:
+
+- If you realize you have only one line of code listed within the code blocks of an if-elseif-else statement, you can remove the curly braces of the code block and white space. Microsoft recommends that curly braces be used consistently for all of the code blocks of an if-elseif-else statement (either present or removed consistently).
+- Only remove the curly braces of a code block when it makes the code more readable. It's always acceptable to include curly braces.
+- Only remove the line feed if it makes the code more readable. Microsoft suggests that your code will be more readable when each statement is placed on its own code line.
+
+### Branch the flow of code using the switch-case construct in C#
+
+#### Learning objectives
+After you complete this module, you'll be able to:
+
+Use the switch-case construct to match a variable or expression against several possible outcomes
+Convert code that uses an if-elseif-else construct into a switch-case construct
+
+#### The switch is best used when:
+
+You have a single value (variable or expression) that you want to match against many possible values.
+For any given match, you need to execute a couple of lines of code at most.
+
+#### Recap
+Here's the main takeaways you learned about the switch statement:
+
+- Use the switch statement when you have one value with many possible matches, each match requiring a branch in your code logic.
+- A single switch section containing code logic can be matched using one or more labels defined by the case keyword.
+- Use the optional default keyword to create a label and a switch section that will be used when no other case labels match.
