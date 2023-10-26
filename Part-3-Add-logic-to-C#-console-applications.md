@@ -149,3 +149,40 @@ Here are a few of the takeaways from this unit:
 - If your code block has only one line of code, you can eliminate the curly braces and white space if you wish.
 
 ### 5. Add looping logic to your code using the do-while and while statements in C#
+#### Learning objectives
+After you complete this module, you'll be able to:
+
+Write code that uses the do-while statement to iterate through a code block
+Write code that uses the while statement to iterate through a code block
+Use the continue statement to step directly to the Boolean evaluation
+
+```
+Random random = new Random();
+int current = random.Next(1, 11);
+
+do
+{
+    current = random.Next(1, 11);
+
+    if (current >= 8) continue;
+
+    Console.WriteLine(current);
+} while (current != 7);
+```
+- The first thing that we do inside the code block is to assign a new random value to current. Next, we check to see if current is greater than or equal to 8. If this expression returns true, the continue key word will transfer control to the end of the code block and the while will evaluate (current != 7). So, the loop will continue to iterate as long as the value of current is not equal to 7.
+
+- The key to this step of the exercise is the line of code containing the continue key word:
+
+- Since our code that writes the value of current to the console is located after the if (current >= 8) continue;, our code ensures that a value of current that is greater than or equal to 8 will never be written to the output window.
+
+#### Consider the difference between the continue and break statements.
+
+- As you saw in this last step, the continue statement transfers execution to the end of the current iteration. This behavior is different than the behavior we saw with the break statement. The break statement terminates the iteration (or switch) and transfers control to the statement that follows the terminated statement. If there is no statement after the terminated statement, then control transfers to the end of the file or method.
+
+#### Recap
+There's a few important ideas you should take away from this unit:
+
+The do-while statement iterates through a code block at least once, and may continue to iterate based on a Boolean expression. The evaluation of the Boolean expression usually depends on some value generated or retrieved inside of the code block.
+The while statement evaluates a Boolean expression first, and continues to iterate through the code block as long as the Boolean expression evaluates to true.
+The continue keyword to step immediately to the Boolean expression.
+- The foreach is easy to implement when the number of array elements is unknown. The foreach is a good choice when the index number of the selected array element isn't important. The foreach may run faster when the selected item is used multiple times within the code block.
