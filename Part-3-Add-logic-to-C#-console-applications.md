@@ -186,3 +186,5 @@ The do-while statement iterates through a code block at least once, and may cont
 The while statement evaluates a Boolean expression first, and continues to iterate through the code block as long as the Boolean expression evaluates to true.
 The continue keyword to step immediately to the Boolean expression.
 - The foreach is easy to implement when the number of array elements is unknown. The foreach is a good choice when the index number of the selected array element isn't important. The foreach may run faster when the selected item is used multiple times within the code block.
+
+### 5. Guided project - Develop conditional branching and looping structures in C#
