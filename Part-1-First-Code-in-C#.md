@@ -1,5 +1,7 @@
 ## [Get Started with C#](https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotnet-35129-website)
 
+### All C# courses on Microsoft Learn https://dotnet.microsoft.com/en-us/learn/csharp
+
 # 1. Write your first C# code
 - Write your first lines of C# code.
 - Use two different techniques to print a message as output.
