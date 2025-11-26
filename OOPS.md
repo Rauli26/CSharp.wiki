@@ -14,9 +14,22 @@
 ### Inheritance
 - Inheritance is the mechanism that allows class(called subclass or derived class) to inherit properties and behavior from another class (called superclass or base class).
 - It promotes code reuse and creation of a hierarchy of classes.
+- This creates an “is-a” relationship: the derived class is a type of the base class. So anywhere a base-class object is expected, a derived-class object can be used. 
+- C# supports single-inheritance between classes (a class can directly inherit from only one base class).
+- But you can build multi-level inheritance (A → B → C) or hierarchical inheritance (one base class with many derived classes).
+#### Method Overriding
+- By default, methods in C# are not overrideable. To allow a derived class to change a method’s behavior, the method in the base class must be marked virtual (or abstract).
+- In the derived class, you use the override keyword to provide a new implementation for that method.
+##### runtime polymorphism
+- When you call the method on a base-class reference but referencing a derived-class object, the derived class’s version (the override) runs. This is a key aspect of runtime polymorphism (dynamic dispatch).
+
 ### Polymorphism 
 - Polymorphism means "many forms." It allows objects of different classes to be treated as objects of a common base class.
 - Polymorphism enables method overriding, where a subclass can provide a specific implementation of a method defined in its superclass.
+- In C#, polymorphism is broadly categorized into two types: compile-time (static) polymorphism and runtime (dynamic) polymorphism. 
+- The benefit: code that is more flexible, extensible, and maintainable. You can write generic code that works with different types of objects, without knowing exact types in advance.
+#### 1. Compile-Time Polymorphism (Method Overloading / Operator Overloading) - Example: having multiple methods with same name but different parameters.
+#### Runtime Polymorphism (Method Overriding / Dynamic Dispatch)
 ### Abstraction
 - Abstraction is the process of simplifying complex reality by modeling the classes based on essential properties and behavior relevant to the problem while ignoring irrelevant details. 
 - It involves defining interfaces or abstract classes that specify a contract without providing a complete implementation.
