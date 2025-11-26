@@ -305,3 +305,6 @@ class Program
 }
 ```
 - In this example, the this keyword is used in the MyClass constructor and the InstanceMethod to refer to the instanceVar member specific to each instance. The StaticMethod does not use this because it's a static method and doesn't have access to instance-specific data. It can, however, access the staticVar, which is a static variable common to all instances of the class.
+
+### What is the difference between dispose() and finalize()?
+- Although CLR uses Dispose and Finalize both methods to perform garbage collection. The Finalize method is called automatically by the runtime while the programmer calls the Dispose method.
