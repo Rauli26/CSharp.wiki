@@ -131,7 +131,7 @@ If you add a new shape — e.g. Triangle : Shape — you just extend the system 
 This adheres to OCP and makes it easy to grow the application without breaking existing functionality.
 ````
 
-#### LSP — Liskov Substitution Principle
+#### 3. LSP — Liskov Substitution Principle
 
 ````
 // Suppose we have 
@@ -155,6 +155,93 @@ void MakeBirdFly(Bird b)
 // Calling MakeBirdFly(new Penguin()) will cause runtime error — violating LSP because Penguin cannot substitute for Bird in all contexts. That violates the contract “any subtype should behave as the base type expects.”
 
 // Better design might require rethinking the hierarchy (e.g. separate “FlyingBird” vs “NonFlyingBird”). This ensures derived class behavior doesn’t break expectations.
+````
+
+#### 4. ISP — Interface Segregation Principle
+
+````
+//Bad / Fat Interface
+public interface IWorker
+{
+    void Work();
+    void Eat();
+    void Sleep();
+}
+
+public class Robot : IWorker
+{
+    public void Work() { }
+    public void Eat() { throw new NotSupportedException(); }
+    public void Sleep() { throw new NotSupportedException(); }
+}
+// Robot is forced to implement methods it does not need/use — that violates ISP.
+
+// Better (Segregated Interfaces)
+public interface IWorkable { void Work(); }
+public interface IFeedable { void Eat(); }
+public interface IRestable { void Sleep(); }
+
+public class Human : IWorkable, IFeedable, IRestable
+{
+    public void Work() { }
+    public void Eat() { }
+    public void Sleep() { }
+}
+
+public class Robot : IWorkable
+{
+    public void Work() { }
+}
+Now Robot only implements what it needs (IWorkable), and no unnecessary methods — respecting ISP.
+````
+
+#### 5. DIP — Dependency Inversion Principle
+
+````
+// Bad — High-level depends on low-level
+public class SqlDatabase
+{
+    public void Save(object data) { /* save to SQL */ }
+}
+
+public class UserService
+{
+    private SqlDatabase _db = new SqlDatabase();
+
+    public void SaveUser(User user)
+    {
+        _db.Save(user);
+    }
+}
+// Here UserService (high-level) depends directly on concrete SqlDatabase (low-level) — tight coupling, hard to change or test.
+
+//Better — Depend on abstraction (interface)
+public interface IDatabase
+{
+    void Save(object data);
+}
+
+public class SqlDatabase : IDatabase
+{
+    public void Save(object data) { /* save to SQL */ }
+}
+
+public class UserService
+{
+    private readonly IDatabase _db;
+
+    public UserService(IDatabase db)
+    {
+        _db = db;
+    }
+
+    public void SaveUser(User user)
+    {
+        _db.Save(user);
+    }
+}
+// Now UserService depends on the abstraction IDatabase, not the concrete SQL implementation. You can easily swap in a different database (NoSQL, in-memory, mock for tests) — making code more flexible and testable
+
 ````
 
 ### Design Pattern
