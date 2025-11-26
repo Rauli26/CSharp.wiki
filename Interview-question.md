@@ -48,6 +48,11 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 - Generally, each middleware may handle the incoming requests and passes execution to the next middleware for further processing. But a middleware component can decide not to call the next piece of middleware in the pipeline. This is called short-circuiting or terminate the request pipeline.
 ### SOLID Principle
 - The SOLID principles are a set of five guidelines for designing object-oriented software, so that code is easier to maintain, extend, and less error-prone.
+
+````
+<img width="1122" height="556" alt="image" src="https://github.com/user-attachments/assets/beb1fa10-0112-41e9-a112-c79481be770d" />
+
+````
 ### Design Pattern
 ### Can web API have method overloading 
 - Web APIs, like those built with RESTful principles, do not support method overloading in the same way that programming languages do. In traditional programming languages, method overloading allows you to define multiple methods in a class with the same name but different parameter lists, and the appropriate method is called based on the number or types of arguments passed.
