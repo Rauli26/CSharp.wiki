@@ -49,6 +49,108 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 ### SOLID Principle
 - The SOLID principles are a set of five guidelines for designing object-oriented software, so that code is easier to maintain, extend, and less error-prone.
 <img width="1122" height="556" alt="image" src="https://github.com/user-attachments/assets/0b9c980a-1e37-4cd7-a4e5-863610f4efcf" />
+#### 1. SRP — Single Responsibility Principle
+````
+//Bad / Violating SRP
+public class UserManager
+{
+    public void CreateUser(string name, string email)
+    {
+        // 1) Save user to database
+        // 2) Send welcome email
+        // 3) Log the creation
+    }
+}
+// This UserManager class does three things: database save, email sending, logging — meaning multiple reasons to change.
+
+// Better (Respecting SRP)
+public class User { public string Name; public string Email; }
+
+public class UserRepository
+{
+    public void Save(User user)
+    {
+        // logic to save user to database
+    }
+}
+
+public class EmailService
+{
+    public void SendWelcomeEmail(string email)
+    {
+        // logic to send email
+    }
+}
+
+public class Logger
+{
+    public void Log(string message) { /* logging logic */ }
+}
+//Now each class has a single responsibility. If email logic changes, only EmailService changes; database logic stays unaffected — improving maintainability.
+````
+#### 2. OCP — Open/Closed Principle
+````
+// Imagine we have shape-related code:
+public abstract class Shape
+{
+    public abstract double Area();
+}
+
+public class Rectangle : Shape
+{
+    public double Width, Height;
+    public override double Area()
+    {
+        return Width * Height;
+    }
+}
+
+public class Circle : Shape
+{
+    public double Radius;
+    public override double Area()
+    {
+        return Math.PI * Radius * Radius;
+    }
+}
+
+public class AreaCalculator
+{
+    public double TotalArea(IEnumerable<Shape> shapes)
+    {
+        return shapes.Sum(s => s.Area());
+    }
+}
+Shape and AreaCalculator are “closed” for modification (we don’t need to edit them).
+
+If you add a new shape — e.g. Triangle : Shape — you just extend the system (add a new class), without modifying existing classes. The system is “open for extension, closed for modification.”
+
+This adheres to OCP and makes it easy to grow the application without breaking existing functionality.
+````
+#### LSP — Liskov Substitution Principle
+````
+// Suppose we have 
+public class Bird
+{
+    public virtual void Fly() { Console.WriteLine("Flying"); }
+}
+
+public class Penguin : Bird
+{
+    public override void Fly()
+    {
+        throw new NotSupportedException("Penguins can't fly!");
+    }
+}
+// Suppose we have method
+void MakeBirdFly(Bird b)
+{
+    b.Fly();
+}
+// Calling MakeBirdFly(new Penguin()) will cause runtime error — violating LSP because Penguin cannot substitute for Bird in all contexts. That violates the contract “any subtype should behave as the base type expects.”
+
+// Better design might require rethinking the hierarchy (e.g. separate “FlyingBird” vs “NonFlyingBird”). This ensures derived class behavior doesn’t break expectations.
+````
 
 ### Design Pattern
 ### Can web API have method overloading 
