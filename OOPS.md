@@ -28,8 +28,24 @@
 - Polymorphism enables method overriding, where a subclass can provide a specific implementation of a method defined in its superclass.
 - In C#, polymorphism is broadly categorized into two types: compile-time (static) polymorphism and runtime (dynamic) polymorphism. 
 - The benefit: code that is more flexible, extensible, and maintainable. You can write generic code that works with different types of objects, without knowing exact types in advance.
-#### 1. Compile-Time Polymorphism (Method Overloading / Operator Overloading) - Example: having multiple methods with same name but different parameters.
+#### 1. Compile-Time Polymorphism (Method Overloading / Operator Overloading) 
+- Example: having multiple methods with same name but different parameters.
 #### Runtime Polymorphism (Method Overriding / Dynamic Dispatch)
+- Runtime polymorphism, also called dynamic polymorphism, is when the decision of which implementation of a method to call is made at runtime, based on the actual type of the object — not just the compile-time (reference) type.
+
+### How abstract, virtual, and override interplay in C#
+- A method marked abstract means: “there is no implementation here — derived (non-abstract) classes must provide one.
+- An abstract method is implicitly virtual: derived classes override it in order to supply a concrete implementation
+- A method marked virtual means: “I have a default implementation here — but derived classes are allowed (but not required) to override it.
+- In a derived class, when you implement/override a method from the base class (whether that base method was abstract or virtual), you use the override keyword.
+- Why both exist and how they complement each other
+
+abstract = “no default; you must implement.”
+
+virtual = “here’s a default; override if needed.”
+
+override = how derived classes supply a new implementation for either abstract or virtual members.
+
 ### Abstraction
 - Abstraction is the process of simplifying complex reality by modeling the classes based on essential properties and behavior relevant to the problem while ignoring irrelevant details. 
 - It involves defining interfaces or abstract classes that specify a contract without providing a complete implementation.
