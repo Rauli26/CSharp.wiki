@@ -49,7 +49,8 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 ### SOLID Principle
 - The SOLID principles are a set of five guidelines for designing object-oriented software, so that code is easier to maintain, extend, and less error-prone.
 <img width="1122" height="556" alt="image" src="https://github.com/user-attachments/assets/0b9c980a-1e37-4cd7-a4e5-863610f4efcf" />
-#### 1. SRP — Single Responsibility Principle
+####  1. SRP — Single Responsibility Principle
+
 ````
 //Bad / Violating SRP
 public class UserManager
@@ -88,7 +89,9 @@ public class Logger
 }
 //Now each class has a single responsibility. If email logic changes, only EmailService changes; database logic stays unaffected — improving maintainability.
 ````
-#### 2. OCP — Open/Closed Principle
+
+####  2. OCP — Open/Closed Principle
+
 ````
 // Imagine we have shape-related code:
 public abstract class Shape
@@ -127,7 +130,9 @@ If you add a new shape — e.g. Triangle : Shape — you just extend the system 
 
 This adheres to OCP and makes it easy to grow the application without breaking existing functionality.
 ````
+
 #### LSP — Liskov Substitution Principle
+
 ````
 // Suppose we have 
 public class Bird
