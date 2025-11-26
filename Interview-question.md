@@ -3,6 +3,24 @@
 Eg public string FirstName { get; set; } = null!;
 ### property as nullable 
 public string? FirstName { get; set; }
+### null-coalescing operator (??) - powerful tool to handle null values — and avoid a lot of boilerplate if-checks.
+- The expression a ?? b returns the left operand (a) if it isn’t null; otherwise it returns the right operand (b).
+````
+string userInput = null;
+string displayName = userInput ?? "Guest";
+
+Console.WriteLine(displayName);  // Output: "Guest"
+
+similar to if else 
+
+string displayName;
+if (userInput != null)
+    displayName = userInput;
+else
+    displayName = "Guest";
+
+````
+- You can use this both with reference types (e.g. string, custom objects), and with nullable value types (e.g. int?).
 ### Boxing unboxing
 - Boxing is the process of converting a value type (e.g., int) into a reference type (e.g., object), while unboxing is the reverse process of converting a reference type back into a value type
 ### constructor destructor
