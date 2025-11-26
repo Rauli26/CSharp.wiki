@@ -10,6 +10,7 @@
 ### Encapsulation 
 - Encapsulation is the concept of bundling data (attributes or properties) and the methods (functions) that operate on that data into a single unit called a class.
 - It also involves controlling access to the data by using access modifiers (e.g., public, private, protected) to restrict direct access to internal data.
+- In practice, that usually means: make fields private, and expose them (if needed) through public properties or methods — often with validation or logic.
 ### Inheritance
 - Inheritance is the mechanism that allows class(called subclass or derived class) to inherit properties and behavior from another class (called superclass or base class).
 - It promotes code reuse and creation of a hierarchy of classes.
