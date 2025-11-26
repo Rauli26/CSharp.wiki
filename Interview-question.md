@@ -48,6 +48,7 @@ SOAP is an XML-based messaging protocol for exchanging structured data in a plat
 - Generally, each middleware may handle the incoming requests and passes execution to the next middleware for further processing. But a middleware component can decide not to call the next piece of middleware in the pipeline. This is called short-circuiting or terminate the request pipeline.
 ### SOLID Principle
 - The SOLID principles are a set of five guidelines for designing object-oriented software, so that code is easier to maintain, extend, and less error-prone.
+<img width="1122" height="556" alt="image" src="https://github.com/user-attachments/assets/0b9c980a-1e37-4cd7-a4e5-863610f4efcf" />
 
 ````
 <img width="1122" height="556" alt="image" src="https://github.com/user-attachments/assets/beb1fa10-0112-41e9-a112-c79481be770d" />
